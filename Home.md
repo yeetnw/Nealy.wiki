@@ -1,1 +1,1 @@
-Welcome to the Nealy wiki!
+Home Page
